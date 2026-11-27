@@ -2,7 +2,11 @@
 
 > Online článek a kontext na Vibemaker: [AI Architekt infografiky](https://vibemaker.cz/clanek/architekt-didakticke-infografiky/)
 
-[![AI Architekt infografiky](docs/nahled.gif)](https://vibemaker.cz/clanek/architekt-didakticke-infografiky/)
+<p align="center">
+  <a href="https://vibemaker.cz/clanek/architekt-didakticke-infografiky/">
+    <img src="docs/nahled.gif" alt="AI Architekt infografiky">
+  </a>
+</p>
 
 [English](README.md)
 
