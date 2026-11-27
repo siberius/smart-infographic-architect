@@ -1,5 +1,9 @@
 # Smart Prompt: Architekt didaktické infografiky
 
+> Online článek a kontext na Vibemaker: [AI Architekt infografiky](https://vibemaker.cz/clanek/architekt-didakticke-infografiky/)
+
+[![AI Architekt infografiky](docs/nahled.gif)](https://vibemaker.cz/clanek/architekt-didakticke-infografiky/)
+
 [English](README.md)
 
 Vizuálně-didaktický prompt inspirovaný metodikou Erica Curtse (Control Alt Achieve), který převádí odborný text či data na přehledný blueprint infografiky, barevnou paletu s HEX kódy a anglický prompt pro obrazový generátor.

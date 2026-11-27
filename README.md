@@ -1,5 +1,9 @@
 # Smart Prompt: AI Infographic Architect
 
+> Article and context on Vibemaker: [AI Infographic Architect](https://vibemaker.cz/clanek/architekt-didakticke-infografiky/)
+
+[![AI Infographic Architect](docs/nahled.gif)](https://vibemaker.cz/clanek/architekt-didakticke-infografiky/)
+
 [Česky](README.cs.md)
 
 A visual-didactics prompt inspired by Eric Curts (Control Alt Achieve) that turns dense text or datasets into a structured infographic blueprint, HEX color system and copy-ready English image prompt.
